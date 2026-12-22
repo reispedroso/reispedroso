@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Eduardo Pedroso — Software Developer based in Brazil">
+<img src="./assets/header.svg?v=2" width="100%" alt="Eduardo Pedroso — Software Developer based in Brazil">
 
 I study Computer Science and work with e-commerce integrations in Brazil. When a product shows up in an ERP but never reaches the marketplace, I trace the data from one system to the next to find out where it stopped.
 
