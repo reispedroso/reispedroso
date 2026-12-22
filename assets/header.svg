@@ -7,11 +7,11 @@
 <clipPath id="type"><rect class="type" x="65" y="32" width="210" height="40"/></clipPath>
 </defs>
 <style>
-@keyframes type{from{width:0}to{width:210px}}
+@keyframes type{from{width:0}to{width:66px}}
 @keyframes blink{50%{opacity:0}}
 @keyframes draw{from{stroke-dashoffset:850}to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:no-preference){
-.type{animation:type 1.3s steps(19) both}
+.type{animation:type 1.3s steps(6) both}
 .cursor{animation:blink 1.2s steps(1) infinite}
 path{stroke-dasharray:850;animation:draw 2.4s ease-out both}}
 </style>
@@ -55,8 +55,8 @@ path{stroke-dasharray:850;animation:draw 2.4s ease-out both}}
 <path d="M490 411 C610 365 655 300 730 288 S855 143 960 265" opacity="0.23"/>
 </g>
 <g font-family="Consolas,monospace" font-size="18" fill="#65efbd">
-<text x="44" y="58">$</text><text x="65" y="58" clip-path="url(#type)">whoami</text><rect class="cursor" x="134" y="43" width="10" height="18"/>
-<text x="910" text-anchor="end" y="58" font-size="16">@reispedroso</text></g>
+<text x="44" y="58">$</text><text x="65" y="58" clip-path="url(#type)">whoami</text><rect class="cursor" x="134" fill="#65efbd" y="43" width="10" height="18"/>
+<text x="727" text-anchor="end" y="58" font-size="16">@reispedroso</text></g>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="41" y="145" font-weight="700" font-size="65" letter-spacing="-2.5" fill="#f5fffc">Eduardo Pedroso</text>
 <text x="45" y="200" font-size="27" fill="#bfdbd5">Software Developer<tspan fill="#52e6ab">  /  </tspan>Brazil</text></g></g></svg>
