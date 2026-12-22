@@ -1,44 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="470" height="212" viewBox="0 0 470 212">
-<title>AddioPeccati — public repository</title>
-<defs><linearGradient id="stone" x2=".8" y2="1"><stop stop-color="#f7f8f9"/><stop offset="1" stop-color="#edf0f2"/></linearGradient></defs>
-<rect x="1" y="1" width="468" height="210" rx="13" fill="url(#stone)" stroke="#d4dade"/>
-<path d="M344 143V91a46 46 0 0 1 92 0V143Z" fill="#fcfcfc" stroke="#d6dde1"/>
-<rect transform="rotate(-90 390 91)" x="388" y="47" width="4" height="4" fill="#87b8d0"/><rect transform="rotate(-80 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(-70 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(-60 390 91)" x="388" y="47" width="4" height="4" fill="#87b8d0"/><rect transform="rotate(-50 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(-40 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(-30 390 91)" x="388" y="47" width="4" height="4" fill="#87b8d0"/><rect transform="rotate(-20 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(-10 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(0 390 91)" x="388" y="47" width="4" height="4" fill="#87b8d0"/><rect transform="rotate(10 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(20 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(30 390 91)" x="388" y="47" width="4" height="4" fill="#87b8d0"/><rect transform="rotate(40 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(50 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(60 390 91)" x="388" y="47" width="4" height="4" fill="#87b8d0"/><rect transform="rotate(70 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(80 390 91)" x="388" y="47" width="4" height="4" fill="#c6cfd3"/><rect transform="rotate(90 390 91)" x="388" y="47" width="4" height="4" fill="#87b8d0"/>
-<path d="M352 143V91a38 38 0 0 1 76 0V143M339 143h102" stroke="#d2dce1" fill="none"/>
+<title>AddioPeccati — Public source</title>
+<defs><linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#f7f8fa"/><stop offset="1" stop-color="#edf1f4"/></linearGradient></defs>
 <style>
-@keyframes secure {
-  0%,34%,60%,100% {transform:translateY(0)}
-  42%,49% {transform:translateY(-9px)}
-  55% {transform:translateY(1px)}
-}
-@keyframes confirm {
-  0%,35%,100% {stroke-dashoffset:0}
-  41%,55% {stroke-dashoffset:24}
-  68% {stroke-dashoffset:0}
-}
-@keyframes pulse {
-  0%,55% {opacity:0;transform:scale(.65)}
-  59% {opacity:.68}
-  75%,100% {opacity:0;transform:scale(1.3)}
-}
-@media (prefers-reduced-motion: no-preference){
-  .shackle {animation:secure 5s ease-in-out infinite}
-  .tick {animation:confirm 5s ease-in-out infinite}
-  .ring {animation:pulse 5s ease-out infinite}
-}
+@keyframes draw{0%,44%{stroke-dashoffset:82} 69%,91%{stroke-dashoffset:0}100%{stroke-dashoffset:82}}
+@media(prefers-reduced-motion:no-preference){.trace{stroke-dasharray:82;animation:draw 5s ease-in-out infinite}}
 </style>
-<g transform="translate(367 78) scale(1.34)" stroke="#465560" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none">
-  <g transform="translate(17 21)"><circle class="ring" opacity="0" r="28" stroke-width="1.6"/></g>
-  <path class="shackle" d="M7 25V10a10 10 0 0 1 20 0v5"/>
-  <rect x="1" y="15" width="32" height="24" rx="5" fill="#d6eaf4"/>
-  <path class="tick" stroke="#112332" stroke-dasharray="24 24" d="M10 27l5 5 9 -10"/>
+<rect x="1" y="1" width="468" height="210" rx="12" fill="url(#bg)" stroke="#d6dde2"/>
+<g font-family="Consolas,Menlo,monospace" font-size="16" fill="#435764">
+<text x="24" y="37"><tspan fill="#27749b">$ </tspan>cd apps/addiopeccati</text>
+<text x="446" y="37" text-anchor="end" fill="#536773">public ↗</text></g>
+<path d="M1 55H469" stroke="#d6dde2"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#202a33">
+<text x="23" y="104" font-size="35" font-weight="700" letter-spacing="-1">AddioPeccati</text>
+<text x="24" y="137" font-size="19" fill="#42515d">Browser-only checklist</text></g>
+<g transform="translate(369 80)" fill="none" stroke="#52626e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="2" width="67" height="51" rx="6"/><path d="M3 15H70M11 9h2m5 0h2"/><path class="trace" d="M24 33l9 9 17 -18" stroke="#529dc6" stroke-width="4"/>
 </g>
-
-<text x="26" y="38" font-family="Consolas,monospace" font-size="15" fill="#526371" letter-spacing="1.3">II  /  WEB</text>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#222b33">
-<text x="25" y="87" font-size="36" font-weight="650" letter-spacing="-1">AddioPeccati</text>
-<text x="27" y="120" font-size="19" fill="#4b5962">Private checklist for confession</text>
-<text x="27" y="147" font-size="16" fill="#52606a">View source on GitHub ↗</text>
-</g>
-<path d="M27 166H442" stroke="#d7dde1"/>
-<text x="27" y="193" font-size="16" font-family="Consolas,monospace" fill="#455863">React · TypeScript · Vitest</text></svg>
+<text x="24" y="186" font-size="16" font-family="Consolas,Menlo,monospace" fill="#455a68">React · TypeScript · Vitest</text></svg>
