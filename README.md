@@ -1,4 +1,4 @@
-<img src="./assets/header.svg?v=7" width="100%" alt="Eduardo Pedroso — Software Developer and Technical Support">
+<img src="./assets/header.svg?v=8" width="100%" alt="Eduardo Pedroso — Software Developer and Technical Support">
 
 I build web and mobile apps with **TypeScript, React and React Native**. I study **Computer Science at Estácio** in Brazil and have **five years of experience in technical support**. I’ve also worked with C#, GraphQL and PostgreSQL on the backend.
 
@@ -24,8 +24,8 @@ Também leio literatura clássica e escrevo fantasia. Gosto de imaginar como a h
 ## Selected projects
 
 <p>
-  <a href="#hoose"><img src="./assets/hoose.svg?v=7" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
-  <a href="https://github.com/reispedroso/addiopeccati"><img src="./assets/addiopeccati.svg?v=7" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
+  <a href="#hoose"><img src="./assets/hoose.svg?v=8" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
+  <a href="https://github.com/reispedroso/addiopeccati"><img src="./assets/addiopeccati.svg?v=8" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
 </p>
 
 ### Hoose
