@@ -1,4 +1,4 @@
-<img src="./assets/header.svg?v=9" width="100%" alt="Eduardo Pedroso — Software Developer and Technical Support">
+<img src="https://raw.githubusercontent.com/reispedroso/reispedroso/3414ab077f1c95adc444d2c7cd95671ffb2670e7/assets/header.svg" width="100%" alt="Eduardo Pedroso — Software Developer and Technical Support">
 
 I build web and mobile apps with **TypeScript, React and React Native**. I study **Computer Science at Estácio** in Brazil and have **five years of experience in technical support**. I’ve also worked with C#, GraphQL and PostgreSQL on the backend.
 
@@ -24,8 +24,8 @@ Também leio literatura clássica e escrevo fantasia. Gosto de imaginar como a h
 ## Selected projects
 
 <p>
-  <a href="#hoose"><img src="./assets/hoose.svg?v=9" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
-  <a href="https://github.com/reispedroso/addiopeccati"><img src="./assets/addiopeccati.svg?v=9" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
+  <a href="#hoose"><img src="https://raw.githubusercontent.com/reispedroso/reispedroso/3414ab077f1c95adc444d2c7cd95671ffb2670e7/assets/hoose.svg" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
+  <a href="https://github.com/reispedroso/addiopeccati"><img src="https://raw.githubusercontent.com/reispedroso/reispedroso/3414ab077f1c95adc444d2c7cd95671ffb2670e7/assets/addiopeccati.svg" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
 </p>
 
 ### Hoose
@@ -41,10 +41,10 @@ I built a web app that helps Catholics prepare for confession. Personal selectio
 ## Technologies I use
 
 <p>
-  <img src="./assets/tools-web.svg?v=9" width="610" alt="Web &amp; mobile — TypeScript, React Native, Expo"><br>
-  <img src="./assets/tools-backend.svg?v=9" width="610" alt="Backend &amp; APIs — C#, .NET, GraphQL"><br>
-  <img src="./assets/tools-data.svg?v=9" width="610" alt="Data &amp; testing — PostgreSQL, SQLite, Vitest"><br>
-  <img src="./assets/tools-integrations.svg?v=9" width="610" alt="Integrations — Bling, Shopify, Nuvemshop">
+  <img src="https://raw.githubusercontent.com/reispedroso/reispedroso/3414ab077f1c95adc444d2c7cd95671ffb2670e7/assets/tools-web.svg" width="610" alt="Web &amp; mobile — TypeScript, React Native, Expo"><br>
+  <img src="https://raw.githubusercontent.com/reispedroso/reispedroso/3414ab077f1c95adc444d2c7cd95671ffb2670e7/assets/tools-backend.svg" width="610" alt="Backend &amp; APIs — C#, .NET, GraphQL"><br>
+  <img src="https://raw.githubusercontent.com/reispedroso/reispedroso/3414ab077f1c95adc444d2c7cd95671ffb2670e7/assets/tools-data.svg" width="610" alt="Data &amp; testing — PostgreSQL, SQLite, Vitest"><br>
+  <img src="https://raw.githubusercontent.com/reispedroso/reispedroso/3414ab077f1c95adc444d2c7cd95671ffb2670e7/assets/tools-integrations.svg" width="610" alt="Integrations — Bling, Shopify, Nuvemshop">
 </p>
 
 ## Beyond the terminal
