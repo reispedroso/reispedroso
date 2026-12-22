@@ -1,18 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="408" height="160" viewBox="0 0 408 160">
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="36" viewBox="0 0 610 36">
 <title>Data &amp; testing — PostgreSQL, SQLite, Vitest</title>
-<rect x="1" y="1" width="406" height="158" rx="13" fill="#080c10" stroke="#284152"/>
-<path d="M21 20l5 5-5 5m9 0h6" fill="none" stroke="#69ccff" stroke-width="2" stroke-linecap="round"/>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#f2f8ff">
-<text x="46" y="32" font-size="18" font-weight="600">Data &amp; testing</text>
-<path d="M20 48H388" stroke="#26313a"/>
-<g text-anchor="middle">
-<g transform="translate(74 89)">
-<g fill="none" stroke="#69ccff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M-5 7C-12 16 -15 10 -18 -4S-13 -20 0 -16C13 -20 21 -15 18 -5L12 8L18 9Q13 13 7 11M-5 7Q-10 -4 -6 -11Q-1 -20 7 -12Q13 -6 7 2L6 14Q5 20 0 18Q-3 17 -2 9Q-7 13 -12 10L-5 7L-2 4V9M7 2Q2 -2 7 -7L10 -7"/><path stroke="white" d="M-5 -6l1 1"/></g>
-<text y="47" font-size="16">PostgreSQL</text></g>
-<g transform="translate(204 89)">
-<g fill="none" stroke="#69ccff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="-4" cy="-12" rx="13" ry="5"/><path d="M-17 -12V12Q-15 18 1 16M-17 -4Q-14 2 2 0M-17 4Q-13 9 -1 8M9 -12V-9"/><path d="M2 18Q6 -5 19 -14L16 -1L11 2L15 2Q11 11 4 12" stroke="white"/></g>
-<text y="47" font-size="16">SQLite</text></g>
-<g transform="translate(334 89)">
-<g fill="none" stroke="#69ccff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path fill="#69ccff" d="M3 -19L-10 0H-2L-5 10L10 -9H2Z"/><path stroke="white" stroke-width="3.5" d="M-17 4L-4 17L18 -6"/></g>
-<text y="47" font-size="16">Vitest</text></g>
-</g></g></svg>
+<rect width="610" height="36" fill="white" rx="6"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#121a21" font-size="15">
+<text x="10" y="23" font-weight="600">Data &amp; testing</text>
+<path stroke="#80d5ff" stroke-width="2" d="M143 9v18"/>
+<g transform="translate(176 18)"><g transform="scale(.54)" text-anchor="middle"><g fill="none" stroke="#058ccc" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-5 7C-12 16 -15 10 -18 -4S-13 -20 0 -16C13 -20 21 -15 18 -5L12 8L18 9Q13 13 7 11M-5 7Q-10 -4 -6 -11Q-1 -20 7 -12Q13 -6 7 2L6 14Q5 20 0 18Q-3 17 -2 9Q-7 13 -12 10L-5 7L-2 4V9M7 2Q2 -2 7 -7L10 -7"/><path stroke="#111921" d="M-5 -6l1 1"/></g></g><text x="18" y="5">PostgreSQL</text></g>
+<g transform="translate(322 18)"><g transform="scale(.54)" text-anchor="middle"><g fill="none" stroke="#058ccc" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="-4" cy="-12" rx="13" ry="5"/><path d="M-17 -12V12Q-15 18 1 16M-17 -4Q-14 2 2 0M-17 4Q-13 9 -1 8M9 -12V-9"/><path d="M2 18Q6 -5 19 -14L16 -1L11 2L15 2Q11 11 4 12" stroke="#111921"/></g></g><text x="18" y="5">SQLite</text></g>
+<g transform="translate(477 18)"><g transform="scale(.54)" text-anchor="middle"><g fill="none" stroke="#058ccc" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path fill="#058ccc" d="M3 -19L-10 0H-2L-5 10L10 -9H2Z"/><path stroke="#111921" stroke-width="3.5" d="M-17 4L-4 17L18 -6"/></g></g><text x="18" y="5">Vitest</text></g>
+</g></svg>
