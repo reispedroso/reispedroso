@@ -1,18 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="408" height="160" viewBox="0 0 408 160">
-<title>E-commerce integrations — Bling, Shopify, Mercado Livre</title>
-<rect x="1" y="1" width="406" height="158" rx="13" fill="#080c10" stroke="#284152"/>
-<path d="M21 20l5 5-5 5m9 0h6" fill="none" stroke="#69ccff" stroke-width="2" stroke-linecap="round"/>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#f2f8ff">
-<text x="46" y="32" font-size="18" font-weight="600">E-commerce integrations</text>
-<path d="M20 48H388" stroke="#26313a"/>
-<g text-anchor="middle">
-<g transform="translate(74 89)">
-<g fill="none" stroke="#69ccff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M-16 -7L0 -16L16 -7L0 2Z M-16 -7V9L0 18L16 9V-7 M0 2V18 M-8 -11L8 -2V5"/><path stroke="white" d="M-11 5L-6 8"/></g>
-<text y="47" font-size="16">Bling</text></g>
-<g transform="translate(204 89)">
-<g fill="none" stroke="#69ccff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M-14 -9H12L16 16H-17Z M-7 -6V-11Q-6 -22 3 -18Q7 -16 7 -7"/><text x="-1" y="11" font-size="19" fill="white" font-weight="bold" stroke="none">S</text></g>
-<text y="47" font-size="16">Shopify</text></g>
-<g transform="translate(334 89)">
-<g fill="none" stroke="#69ccff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><ellipse rx="21" ry="14"/><path stroke="white" d="M-19 -5L-10 -4L-5 -6H3L10 -3L19 -5M-1 -6L-8 0Q-5 4 1 -1L10 5L5 10L-7 4L-11 1L-19 2M10 5L15 1L20 2"/></g>
-<text y="47" font-size="16">Mercado Livre</text></g>
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="36" viewBox="0 0 610 36">
+<title>Integrations — Bling, Shopify, Nuvemshop</title>
+<rect width="610" height="36" fill="white" rx="6"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#121a21" font-size="15">
+<text x="10" y="23" font-weight="600">Integrations</text>
+<path stroke="#80d5ff" stroke-width="2" d="M143 9v18"/>
+<g transform="translate(176 18)"><g transform="scale(.54)" text-anchor="middle"><g fill="none" stroke="#058ccc" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-16 -7L0 -16L16 -7L0 2Z M-16 -7V9L0 18L16 9V-7 M0 2V18 M-8 -11L8 -2V5"/><path stroke="#111921" d="M-11 5L-6 8"/></g></g><text x="18" y="5">Bling</text></g>
+<g transform="translate(322 18)"><g transform="scale(.54)" text-anchor="middle"><g fill="none" stroke="#058ccc" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-14 -9H12L16 16H-17Z M-7 -6V-11Q-6 -22 3 -18Q7 -16 7 -7"/><text x="-1" y="11" font-size="19" fill="#101820" font-weight="bold" stroke="none">S</text></g></g><text x="18" y="5">Shopify</text></g>
+<g transform="translate(477 18)"><g transform="scale(.54)" text-anchor="middle"><path d="M-10 12a10 10 0 1 1 0 -20q5 0 10 8t10 8a9 9 0 1 0 -8 -14M-10 12q6 0 9 -6" fill="none" stroke="#078acb" stroke-width="4.5" stroke-linecap="round"/></g><text x="18" y="5">Nuvemshop</text></g>
+</g></svg>
