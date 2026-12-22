@@ -4,6 +4,8 @@ I study Computer Science and work with e-commerce integrations in Brazil. When a
 
 I also build mobile and web apps. My backend experience includes **C#, GraphQL and PostgreSQL**.
 
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/reispedroso/)
+
 ## Selected projects
 
 <p>
