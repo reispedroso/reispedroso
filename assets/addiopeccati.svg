@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="470" height="212" viewBox="0 0 470 212">
 <title>AddioPeccati — public repository</title>
-<rect x="1" y="1" width="468" height="210" rx="14" fill="#080c10" stroke="#69ccff" stroke-opacity=".35"/><path d="M29 155H441" stroke="#26313a"/>
+<rect x="1" y="1" width="468" height="210" rx="14" fill="#ffffff" stroke="#139ddb" stroke-opacity=".65" stroke-width="2"/><path d="M29 155H441" stroke="#d0e3ef"/>
 <style>
 @keyframes secure {
   0%,34%,60%,100% {transform:translateY(0)}
@@ -23,14 +23,14 @@
   .ring {animation:pulse 5s ease-out infinite}
 }
 </style>
-<g transform="translate(396 23) scale(1.15)" stroke="#69ccff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<g transform="translate(396 23) scale(1.15)" stroke="#139ddb" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none">
   <g transform="translate(17 21)"><circle class="ring" opacity="0" r="28" stroke-width="1.6"/></g>
   <path class="shackle" d="M7 25V10a10 10 0 0 1 20 0v5"/>
-  <rect x="1" y="15" width="32" height="24" rx="5" fill="#0e2635"/>
-  <path class="tick" stroke="#fff" stroke-dasharray="24 24" d="M10 27l5 5 9 -10"/>
+  <rect x="1" y="15" width="32" height="24" rx="5" fill="#e1f5ff"/>
+  <path class="tick" stroke="#112332" stroke-dasharray="24 24" d="M10 27l5 5 9 -10"/>
 </g>
-<g font-family="Consolas,monospace" font-size="16" fill="#69ccff" letter-spacing="1.4">
+<g font-family="Consolas,monospace" font-size="16" fill="#006fa6" letter-spacing="1.4">
 <text x="28" y="46">02   /   WEB</text></g>
-<g font-family="Segoe UI,Arial,sans-serif"><text x="26" y="101" font-size="40" font-weight="700" fill="#fff" letter-spacing="-1">AddioPeccati</text>
-<text x="28" y="137" font-size="20" fill="#cddae3">React · TypeScript · Vitest</text>
-<text x="28" y="185" font-size="18" fill="#69ccff" font-weight="600">View code on GitHub ↗</text></g></svg>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="26" y="101" font-size="40" font-weight="700" fill="#101820" letter-spacing="-1">AddioPeccati</text>
+<text x="28" y="137" font-size="20" fill="#405260">React · TypeScript · Vitest</text>
+<text x="28" y="185" font-size="18" fill="#006fa6" font-weight="600">View code on GitHub ↗</text></g></svg>
