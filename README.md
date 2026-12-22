@@ -22,8 +22,8 @@ Essa experiência influencia os testes que escrevo. No AddioPeccati, por exemplo
 ## Selected projects
 
 <p>
-  <a href="#hoose"><img src="./assets/hoose.svg?v=3" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
-  <a href="https://github.com/reispedroso/addiopeccati"><img src="./assets/addiopeccati.svg?v=3" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
+  <a href="#hoose"><img src="./assets/hoose.svg?v=4" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
+  <a href="https://github.com/reispedroso/addiopeccati"><img src="./assets/addiopeccati.svg?v=4" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
 </p>
 
 ### Hoose
