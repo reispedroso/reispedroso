@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="212" viewBox="0 0 470 212">
+<title>Hoose — in development</title>
+<rect x="1" y="1" width="468" height="210" rx="16" fill="#0b2426" stroke="#60edb9" stroke-opacity=".38"/>
+<g transform="translate(398 26)" stroke="#60edb9" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M1 3Q11 0 20 6Q29 0 39 3V34Q29 31 20 37Q11 31 1 34Z M20 6V37"/></g>
+<g font-family="Consolas,monospace" font-size="16" fill="#60edb9" letter-spacing="1.4">
+<text x="28" y="46">01   /   MOBILE</text></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="26" y="101" font-size="40" font-weight="700" fill="#fff" letter-spacing="-1">Hoose</text>
+<text x="28" y="137" font-size="20" fill="#cddae3">React Native · Expo · SQLite</text>
+<text x="28" y="185" font-size="18" fill="#60edb9" font-weight="600">In development · Private source</text></g></svg>
