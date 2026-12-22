@@ -1,4 +1,4 @@
-<img src="./assets/header.svg?v=3" width="100%" alt="Eduardo Pedroso — Software Developer and Technical Support">
+<img src="./assets/header.svg?v=6" width="100%" alt="Eduardo Pedroso — Software Developer and Technical Support">
 
 I build web and mobile apps with **TypeScript, React and React Native**. I study **Computer Science at Estácio** in Brazil and have **five years of experience in technical support**. I’ve also worked with C#, GraphQL and PostgreSQL on the backend.
 
@@ -22,8 +22,8 @@ Essa experiência influencia os testes que escrevo. No AddioPeccati, por exemplo
 ## Selected projects
 
 <p>
-  <a href="#hoose"><img src="./assets/hoose.svg?v=5" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
-  <a href="https://github.com/reispedroso/addiopeccati"><img src="./assets/addiopeccati.svg?v=5" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
+  <a href="#hoose"><img src="./assets/hoose.svg?v=6" width="49%" alt="Hoose — React Native, Expo and SQLite. Read about the project."></a>
+  <a href="https://github.com/reispedroso/addiopeccati"><img src="./assets/addiopeccati.svg?v=6" width="49%" alt="AddioPeccati — React, TypeScript and Vitest. View source on GitHub."></a>
 </p>
 
 ### Hoose
@@ -38,9 +38,9 @@ I built a web app that helps Catholics prepare for confession. Personal selectio
 
 ## Technologies I use
 
-<p align="center">
-  <img src="./assets/tools-web.svg" width="408" alt="Web &amp; mobile — TypeScript, React Native, Expo">
-  <img src="./assets/tools-backend.svg" width="408" alt="Backend &amp; APIs — C#, .NET, GraphQL">
-  <img src="./assets/tools-data.svg" width="408" alt="Data &amp; testing — PostgreSQL, SQLite, Vitest">
-  <img src="./assets/tools-integrations.svg" width="408" alt="E-commerce integrations — Bling, Shopify, Mercado Livre">
+<p>
+  <img src="./assets/tools-web.svg?v=2" width="610" alt="Web &amp; mobile — TypeScript, React Native, Expo"><br>
+  <img src="./assets/tools-backend.svg?v=2" width="610" alt="Backend &amp; APIs — C#, .NET, GraphQL"><br>
+  <img src="./assets/tools-data.svg?v=2" width="610" alt="Data &amp; testing — PostgreSQL, SQLite, Vitest"><br>
+  <img src="./assets/tools-integrations.svg?v=2" width="610" alt="Integrations — Bling, Shopify, Nuvemshop">
 </p>
