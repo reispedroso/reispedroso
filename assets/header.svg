@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278">
 <title>Eduardo Pedroso — Software Developer and Technical Support</title>
-<defs><linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#f7f8fa"/><stop offset="1" stop-color="#edf1f4"/></linearGradient></defs>
+<defs><linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#300A24"/><stop offset="1" stop-color="#5E2750"/></linearGradient></defs>
 <defs><clipPath id="typing"><rect class="type" width="166" height="32"/></clipPath></defs>
 <style>
 @keyframes type{from{width:0}to{width:166px}}
@@ -12,18 +12,20 @@
 .cursor{animation:move 1.5s steps(14) .35s both,blink 1.1s steps(1) infinite}
 .list{animation:show .35s 1.96s both}}
 </style>
-<rect x="1" y="1" width="958" height="276" rx="14" fill="url(#bg)" stroke="#d6dce1"/>
-<path d="M1 43H959M595 73V245" stroke="#d6dde2"/>
-<g fill="#778895"><circle cx="26" cy="23" r="5"/><circle cx="44" cy="23" r="5" opacity=".55"/><circle cx="62" cy="23" r="5" fill="#79bcdf"/></g>
-<g font-family="Consolas,Menlo,monospace" font-size="16" fill="#536573">
+<rect x="1" y="1" width="958" height="276" rx="14" fill="url(#bg)" stroke="#49203F"/>
+<path d="M1 43H959M595 73V245" stroke="#764560"/>
+<path d="M1 43V15Q1 1 15 1H945Q959 1 959 15V43Z" fill="#261020"/>
+<path d="M25 15l7 7-7 7m12 0h10M837 26h12M878 17h10v10h-10Z" fill="none" stroke="#F5E8F0" stroke-width="2"/>
+<circle cx="926" cy="22" r="12" fill="#E95420"/><path d="M922 18l8 8m0-8-8 8" stroke="white" stroke-width="1.8"/>
+<g font-family="Consolas,Menlo,monospace" font-size="16" fill="#F9EDF5">
 <text x="480" y="29" text-anchor="middle">eduardo@ubuntu: ~</text>
-<text x="932" y="29" text-anchor="end">bash</text>
-<text x="39" y="92" font-size="21"><tspan fill="#27749b">~ $ </tspan>whoami</text>
+<text x="100" y="29" text-anchor="end">bash</text>
+<text x="39" y="92" font-size="21"><tspan fill="#FF996C">eduardo@ubuntu</tspan><tspan fill="#FFCCAC">:~$ </tspan>whoami</text>
 <g transform="translate(632 70)" font-size="20">
-<text y="22" fill="#27749b">~ $</text>
-<g transform="translate(48 0)"><text y="22" textLength="165" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">tree -L 1 apps</text><rect class="cursor" x="169" y="5" width="9" height="20" fill="#73b2d4"/></g>
-<g class="list"><text y="63" fill="#27333e">apps</text><path d="M9 74v62h22M9 98h22" stroke="#84b5cf" stroke-width="2" fill="none"/>
+<text y="22" fill="#FF996C">~ $</text>
+<g transform="translate(48 0)"><text y="22" textLength="165" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">tree -L 1 apps</text><rect class="cursor" x="169" y="5" width="9" height="20" fill="#FF8048"/></g>
+<g class="list"><text y="63" fill="#FFFFFF">apps</text><path d="M9 74v62h22M9 98h22" stroke="#F77943" stroke-width="2" fill="none"/>
 <text x="43" y="105">hoose</text><text x="43" y="143">addiopeccati</text></g></g></g>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#202a33"><text x="36" y="158" font-size="59" letter-spacing="-2.2" font-weight="700">Eduardo Pedroso</text>
-<text x="40" y="204" font-size="23" font-weight="600">Software Developer<tspan fill="#65a5c8"> / </tspan><tspan font-weight="400">Technical Support</tspan></text>
-<text x="40" y="239" font-size="20" fill="#53616e">Computer Science at Estácio</text></g></svg>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#FFFFFF"><text x="36" y="158" font-size="59" letter-spacing="-2.2" font-weight="700">Eduardo Pedroso</text>
+<text x="40" y="204" font-size="23" font-weight="600">Software Developer<tspan fill="#FF8B57"> / </tspan><tspan font-weight="400">Technical Support</tspan></text>
+<text x="40" y="239" font-size="20" fill="#E6CCDD">Computer Science at Estácio</text></g></svg>
