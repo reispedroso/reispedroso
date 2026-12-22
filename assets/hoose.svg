@@ -1,19 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="470" height="212" viewBox="0 0 470 212">
 <title>Hoose — Private code</title>
-<defs><linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#f7f8fa"/><stop offset="1" stop-color="#edf1f4"/></linearGradient></defs>
+<defs><linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#38132E"/><stop offset="1" stop-color="#4A2042"/></linearGradient></defs>
 <style>
 @keyframes draw{0%,5%{stroke-dashoffset:82} 30%,91%{stroke-dashoffset:0}100%{stroke-dashoffset:82}}
 @media(prefers-reduced-motion:no-preference){.trace{stroke-dasharray:82;animation:draw 5s ease-in-out infinite}}
 </style>
-<rect x="1" y="1" width="468" height="210" rx="12" fill="url(#bg)" stroke="#d6dde2"/>
-<g font-family="Consolas,Menlo,monospace" font-size="16" fill="#435764">
-<text x="24" y="37"><tspan fill="#27749b">$ </tspan>cd apps/hoose</text>
-<text x="446" y="37" text-anchor="end" fill="#536773">private</text></g>
-<path d="M1 55H469" stroke="#d6dde2"/>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#202a33">
+<rect x="1" y="1" width="468" height="210" rx="12" fill="url(#bg)" stroke="#764560"/>
+<path d="M1 55V13Q1 1 13 1H457Q469 1 469 13V55Z" fill="#2B1025"/>
+<g font-family="Consolas,Menlo,monospace" font-size="16" fill="#F9EAF3">
+<text x="24" y="37"><tspan fill="#FF996C">$ </tspan>cd apps/hoose</text>
+<text x="446" y="37" text-anchor="end" fill="#FFB694">private</text></g>
+<path d="M1 55H469" stroke="#764560"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#FFFFFF">
 <text x="23" y="104" font-size="35" font-weight="700" letter-spacing="-1">Hoose</text>
-<text x="24" y="137" font-size="19" fill="#42515d">Mobile learning app</text></g>
-<g transform="translate(369 80)" fill="none" stroke="#52626e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-<rect x="17" y="-6" width="38" height="66" rx="7"/><path d="M31 1h10M32 53h8M25 15h22M25 22h15" /><path d="M9 37H63" stroke="#c6d5de" stroke-width="7"/><path class="trace" d="M9 37H48" stroke="#549fc8" stroke-width="7"/>
+<text x="24" y="137" font-size="19" fill="#F1DBE9">Mobile learning app</text></g>
+<g transform="translate(369 80)" fill="none" stroke="#F8EAF2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="17" y="-6" width="38" height="66" rx="7"/><path d="M31 1h10M32 53h8M25 15h22M25 22h15" /><path d="M9 37H63" stroke="#895975" stroke-width="7"/><path class="trace" d="M9 37H48" stroke="#FF8248" stroke-width="7"/>
 </g>
-<text x="24" y="186" font-size="16" font-family="Consolas,Menlo,monospace" fill="#455a68">React Native · Expo · SQLite</text></svg>
+<text x="24" y="186" font-size="16" font-family="Consolas,Menlo,monospace" fill="#EACFDF">React Native · Expo · SQLite</text></svg>
