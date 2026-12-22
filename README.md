@@ -35,3 +35,12 @@ I’m building a mobile app for studying the Catholic faith. Readers can pause a
 I built a web app that helps Catholics prepare for confession. Personal selections stay in the browser. The app checks the question catalog before displaying it, with separate tests for network failures, missing files and invalid content.
 
 [Explore the source](https://github.com/reispedroso/addiopeccati) · [Read the catalog tests](https://github.com/reispedroso/addiopeccati/blob/master/apps/web/src/features/examination/tests/loadExaminationCatalog.test.ts)
+
+## Technologies I use
+
+<p align="center">
+  <img src="./assets/tools-web.svg" width="408" alt="Web &amp; mobile — TypeScript, React Native, Expo">
+  <img src="./assets/tools-backend.svg" width="408" alt="Backend &amp; APIs — C#, .NET, GraphQL">
+  <img src="./assets/tools-data.svg" width="408" alt="Data &amp; testing — PostgreSQL, SQLite, Vitest">
+  <img src="./assets/tools-integrations.svg" width="408" alt="E-commerce integrations — Bling, Shopify, Mercado Livre">
+</p>
