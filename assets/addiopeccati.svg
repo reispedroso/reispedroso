@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="212" viewBox="0 0 470 212">
+<title>AddioPeccati — public repository</title>
+<rect x="1" y="1" width="468" height="210" rx="16" fill="#111d33" stroke="#9bbcff" stroke-opacity=".38"/>
+<g transform="translate(398 26)" stroke="#9bbcff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M7 15v-5a10 10 0 0 1 20 0v5"/><rect x="1" y="15" width="32" height="24" rx="5"/><path d="M17 25v5"/></g>
+<g font-family="Consolas,monospace" font-size="16" fill="#9bbcff" letter-spacing="1.4">
+<text x="28" y="46">02   /   WEB</text></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="26" y="101" font-size="40" font-weight="700" fill="#fff" letter-spacing="-1">AddioPeccati</text>
+<text x="28" y="137" font-size="20" fill="#cddae3">React · TypeScript · Vitest</text>
+<text x="28" y="185" font-size="18" fill="#9bbcff" font-weight="600">View source on GitHub ↗</text></g></svg>
